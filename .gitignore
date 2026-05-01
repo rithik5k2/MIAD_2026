@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*        # 🔥 add this (covers .env.local etc.)
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Model files (VERY IMPORTANT)
+*.h5
+*.pt
+*.pth
+
+# Dataset folders
+data/
+dataset/
+datasets/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Node modules (IMPORTANT for frontend)
+node_modules/
+
+# Build files
+build/
+dist/
+
+# Vite cache (optional but good)
+.vite/
